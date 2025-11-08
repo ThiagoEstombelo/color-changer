@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de JavaScrip</title>
+
+    <style>
+        body{
+             font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 50px;
+      }
+      button {
+        font-size: 18px;
+        padding: 10px 20px;
+        cursor: pointer;
+      }
+      
+       
+    </style>
+</head>
+<body>
+  <h1>Meu primeiro site interativo 🎨</h1>
+  <button onclick="mudarCor()">Mudar cor de fundo</button>
+
+  <script>
+    function mudarCor() {
+        const cores = ["#ff7675", "#74b9ff", "#55efc4", "#ffeaa7", "#a29bfe"];
+        const aleatoria = cores[Math.floor(Math.random() * cores.length)];
+        document.body.style.backgroundColor = aleatoria;
+
+    }
+  </script>
+
+
+</body>
+
+</html>
